@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* 모든 기본 색상 설정을 비웁니다. */
+:root {
+  /* 아무것도 적지 않아도 됩니다. */
+  --background-start: #252629; /* 가로등 빛 아래 밝은 부분 */
+  --background-mid: #191921;   /* 중간 톤 */
+  --background-end: #0f0f12;   /* 깊은 밤 톤 */
+  --foreground: #E1E1E1;     /* Marble Text */
+}
+
+/* globals.css 의 body 부분을 이렇게만 살짝 바꿔주세요 */
+body {
+  color: var(--foreground);
+  background: linear-gradient(
+    to bottom,
+    #222225 0%,    /* 상단을 약간 더 밝게 */
+    #121217 50%,   /* 중간을 더 밝게 유지 */
+    #0f0f12 100%   /* 하단도 살짝 밝게 */
+  );
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  /* 글자 번짐 방지 (이게 핵심입니다) */
+  -webkit-font-smoothing: antialiased; 
+  -moz-osx-font-smoothing: grayscale;
+  font-family: var(--font-montserrat), var(--font-inter), sans-serif;
+}
+
